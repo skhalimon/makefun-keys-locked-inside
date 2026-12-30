@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # Entry: Your Keys Locked Themselves Inside - one-sentence excuse.
+# Coat pocket, latch, spare under the mat: the keys snitch.
 import os
 import sys
 from pathlib import Path
